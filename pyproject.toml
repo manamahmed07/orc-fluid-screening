@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "orc-fluid-screening"
+version = "0.1.0"
+description = "Working-fluid screening for subcritical Organic Rankine Cycles recovering power from sensible low-grade heat sources"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Manam Ahmed" }]
+keywords = ["organic rankine cycle", "waste heat recovery", "working fluid", "thermodynamics", "CoolProp"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Topic :: Scientific/Engineering",
+]
+dependencies = ["numpy", "scipy", "CoolProp"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+plot = ["matplotlib"]
+
+[project.scripts]
+orc-screen = "orcscreen.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

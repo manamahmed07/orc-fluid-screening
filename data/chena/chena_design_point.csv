@@ -1,0 +1,14 @@
+key,value,unit,label_in_source,page
+source_T_in,164,degF,"Water Design Points - Heat source: Tin",516
+source_T_out,135,degF,"Water Design Points - Heat source: Tout",516
+source_flow,530,US gpm,"Water Design Points - Heat source: Flow rate",516
+sink_T_in,40,degF,"Water Design Points - Heat sink: Tin",516
+sink_T_out,49,degF,"Water Design Points - Heat sink: Tout",516
+sink_flow,1614,US gpm,"Water Design Points - Heat sink: Flow rate",516
+wf_mass_flow,26.8,lbm/s,"Refrigerant Design Points - Mass flow rate",516
+p_evap,232,psia,"Refrigerant Design Points - Evaporator/turbine inlet pressure",516
+p_cond,63.6,psia,"Refrigerant Design Points - Condenser/turbine exit pressure",516
+turbine_gross_power,250,kW,"Refrigerant Design Points - Turbine gross power",516
+pump_power,40,kW,"Refrigerant Design Points - Pump power",516
+net_power,210,kW,"Refrigerant Design Points - System output power (net)",516
+thermal_efficiency,8.2,%,"Refrigerant Design Points - Thermal efficiency",516
